@@ -1,20 +1,20 @@
 {
-  "name": "drf_extra_fields",
-  "package": "drf-extra-fields",
-  "version": "1.0.0",
-  "title": "مكتبة drf_extra_fields — مكتبة drf_extra_fields للغة APL للغة APL",
-  "description": "مكتبة drf_extra_fields للغة APL. كلمات عربية للغة APL تلف حزمة drf_extra_fields.",
-  "entry": "drf_extra_fields_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "drf-extra-fields"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "drf_extra_fields"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-drf_extra_fields"
+ "name": "drf_extra_fields",
+ "package": "drf-extra-fields",
+ "version": "1.0.0",
+ "title": "مكتبة drf_extra_fields للغة APL",
+ "description": "مكتبة drf_extra_fields للغة APL. كلمات عربية للغة APL تلف حزمة drf_extra_fields.",
+ "entry": "drf_extra_fields_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "drf-extra-fields"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "drf_extra_fields"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-drf_extra_fields"
 }
